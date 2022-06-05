@@ -1,4 +1,2 @@
 
-## Login页面需求：
-
-[Click It!](https://github.com/exp-express/admin-user/wiki/Login%E9%A1%B5%E9%9D%A2%E9%9C%80%E6%B1%82%E7%82%B9)
+## Login页面需求：[Click It!](https://github.com/exp-express/admin-user/wiki/Login%E9%A1%B5%E9%9D%A2%E9%9C%80%E6%B1%82%E7%82%B9)
