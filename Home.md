@@ -24,4 +24,5 @@
 - [ ] 注册判定name已被使用，出接口判断 
 - [ ] 权限页面router拆分文件 
 - [ ] 用户头像上传模块 以及 实现方案 
+分类：shop：商铺图片，food：食品图片，avatar：头像
 七牛云oss文档： https://developer.qiniu.com/kodo/3828/node-js-v6
