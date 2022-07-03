@@ -6,5 +6,5 @@
 ### 二、TODO
 - [ ] 权限页面router拆分文件
 - [ ] 注册判定name已被使用
-- [ ] dashboard页面
+- [X] dashboard页面
 
